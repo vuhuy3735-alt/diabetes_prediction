@@ -1,0 +1,27 @@
+BenhTim=co	n=3942	mac=1267	ty_le_mac=32.14%
+BenhTim=khong	n=96058	mac=7233	ty_le_mac=7.53%
+BMI=<18.5	n=8494	mac=64	ty_le_mac=0.75%
+BMI=>=30	n=23536	mac=4233	ty_le_mac=17.99%
+BMI=18.5-24.9	n=22219	mac=863	ty_le_mac=3.88%
+BMI=25-29.9	n=45751	mac=3340	ty_le_mac=7.30%
+CaoHuyetAp=co	n=7485	mac=2088	ty_le_mac=27.90%
+CaoHuyetAp=khong	n=92515	mac=6412	ty_le_mac=6.93%
+GioiTinh=Female	n=58552	mac=4461	ty_le_mac=7.62%
+GioiTinh=Male	n=41430	mac=4039	ty_le_mac=9.75%
+GioiTinh=Other	n=18	mac=0	ty_le_mac=0.00%
+Glucose=<100	n=21119	mac=0	ty_le_mac=0.00%
+Glucose=>=126	n=71856	mac=8500	ty_le_mac=11.83%
+Glucose=100-125	n=7025	mac=0	ty_le_mac=0.00%
+HbA1c=<5.7	n=37857	mac=0	ty_le_mac=0.00%
+HbA1c=>=6.5	n=20797	mac=5191	ty_le_mac=24.96%
+HbA1c=5.7-6.4	n=41346	mac=3309	ty_le_mac=8.00%
+HutThuoc=current	n=9286	mac=948	ty_le_mac=10.21%
+HutThuoc=ever	n=4004	mac=472	ty_le_mac=11.79%
+HutThuoc=former	n=9352	mac=1590	ty_le_mac=17.00%
+HutThuoc=never	n=35095	mac=3346	ty_le_mac=9.53%
+HutThuoc=No Info	n=35816	mac=1454	ty_le_mac=4.06%
+HutThuoc=not current	n=6447	mac=690	ty_le_mac=10.70%
+Tuoi=<40	n=45487	mac=710	ty_le_mac=1.56%
+Tuoi=>=60	n=25055	mac=4932	ty_le_mac=19.68%
+Tuoi=40-49	n=14595	mac=999	ty_le_mac=6.84%
+Tuoi=50-59	n=14863	mac=1859	ty_le_mac=12.51%
